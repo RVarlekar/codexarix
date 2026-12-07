@@ -1,0 +1,7 @@
+python-dotenv
+ollama
+requests
+ddgs
+pyttsx3
+SpeechRecognition
+pyaudio
